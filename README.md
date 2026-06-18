@@ -1,11 +1,9 @@
-#  Handwritten Character Recognition — CodeAlpha Internship
-
+#  Handwritten Character Recognition 
 ##  Overview
 This project implements a **Convolutional Neural Network (CNN)** to recognize handwritten digits (0–9) using the **MNIST dataset**.
 
 It is part of my **CodeAlpha Machine Learning Internship** and aims to demonstrate skills in deep learning, computer vision, and model evaluation.
 
----
 
 ##  Dataset
 - **Name**: MNIST
@@ -14,7 +12,6 @@ It is part of my **CodeAlpha Machine Learning Internship** and aims to demonstra
 - **Image Shape**: 28x28 pixels, grayscale
 - **Source**: Loaded directly from TensorFlow/Keras datasets
 
----
 
 ##  Technologies Used
 - Python
@@ -22,7 +19,6 @@ It is part of my **CodeAlpha Machine Learning Internship** and aims to demonstra
 - NumPy
 - Matplotlib & Seaborn
 - Scikit-learn
-
 
 
 ##  Model Architecture
@@ -36,13 +32,15 @@ It is part of my **CodeAlpha Machine Learning Internship** and aims to demonstra
 8. **Dropout**: 30% to prevent overfitting
 9. **Output Layer**: 10 neurons (softmax activation for multi-class classification)
 
----
 
 ##  Results
 - **Test Accuracy**: ~99%
+  
 - **Evaluation Metrics**:
+  
   - Classification Report (Precision, Recall, F1-score)
   - Confusion Matrix
+    
 - **Visualizations**:
   - Training vs Validation Accuracy
   - Training vs Validation Loss
